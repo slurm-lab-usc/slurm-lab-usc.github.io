@@ -16,6 +16,25 @@
 # deform_obj_manip, 3D_afford_obj_manip, multimodal, rl_algs, auto_driving, active_perception, self_sup_rob
 
 - abs:
+  authors: "Kuanning_Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, Yanwei Fu, Daniel Seita, Xiangyang Xue"
+  award: null
+  bib: "@inproceedings{ding2026unilatent,\n
+    \ title={{RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation}},\n
+    \ author={Kuanning_Wang and Ke Fan and Chenhao Qiu and Zeyu Shangguan and Yuqian Fu and Songen Gu and Yanwei Fu and Daniel Seita and Xiangyang Xue},\n
+    \ booktitle={Association for the Advancement of Artificial Intelligence (AAAI)},\n
+    \ Year={2027}\n}"
+  img: ../img/papers/placeholder_new.png
+  links:
+    '[arXiv]': 
+  short_id: 2027_RoboSSF
+  site: 
+  title: "RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation"
+  venue: Association for the Advancement of Artificial Intelligence (AAAI), 2027.
+  video_embed: null
+  tags:
+    - cross_embodiment
+
+- abs:
   authors: "Yufei Ding*, Yi Du*, Weiduo Yuan, Hao Jiang, Dylan Goetting, Lawrence Yunliang Chen, Daniel Seita\u2020, Yue Wang\u2020"
   award: null
   bib: "@inproceedings{ding2026unilatent,\n
