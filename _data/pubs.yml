@@ -16,7 +16,7 @@
 # deform_obj_manip, 3D_afford_obj_manip, multimodal, rl_algs, auto_driving, active_perception, self_sup_rob
 
 - abs:
-  authors: "Kuanning_Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, Yanwei Fu, Daniel Seita, Xiangyang Xue"
+  authors: "Kuanning Wang, Ke Fan, Chenhao Qiu, Zeyu Shangguan, Yuqian Fu, Songen Gu, Yanwei Fu, Daniel Seita, Xiangyang Xue"
   award: null
   bib: "@inproceedings{ding2026unilatent,\n
     \ title={{RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation}},\n
