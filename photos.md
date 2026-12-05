@@ -6,6 +6,10 @@ title: Lab Photos
 lab_photos:
   - year: 2026
     list:
+      - month: December
+        list:
+          - event: "Lab social before the RSS 2027 deadline"
+            photo_url: /img/lab_photos/2026_12_SLURM_PreRSS_Social.jpeg
       - month: September
         list:
           - event: "SLURM Lab members and alumni at IROS 2026 in Pittsburgh"
