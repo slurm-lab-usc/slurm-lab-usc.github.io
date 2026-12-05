@@ -4,15 +4,21 @@ title: Lab Photos
 # slim: true
 
 lab_photos:
-  - semester: Spring 2026
+  - year: 2026
     list:
-      - month: April 
+      - month: September
+        list:
+          - event: "SLURM Lab members and alumni at IROS 2026 in Pittsburgh"
+            photo_url: /img/lab_photos/2026_09_IROS_SLURM.jpg
+          - event: "Zeyu Shangguan and Daniel Seita with the IARL Workshop Best Paper Award for PREFAIL at IROS 2026"
+            photo_url: /img/lab_photos/2026_09_IROS_Zeyu_award.jpg
+            crop_position: top
+      - month: April
         list:
           - event: "Minjune Hwang presenting at ICLR 2026 in Rio de Janeiro"
-            photo_url: /img/lab_photos/ICLR_2026_Minjune.png 
+            photo_url: /img/lab_photos/ICLR_2026_Minjune.png
           - event: "Daniel Seita presenting at ICLR 2026 in Rio de Janeiro"
-            photo_url: /img/lab_photos/ICLR_2026_Daniel.png 
-
+            photo_url: /img/lab_photos/ICLR_2026_Daniel.png
       - month: March
         list:
           - event: "Lab social: hiking (northwest LA background)"
@@ -23,7 +29,7 @@ lab_photos:
         list:
           - event: Pizza and healthy snacks before the IROS 2026 deadline
             photo_url: /img/lab_photos/2026_02_pre_IROS.jpeg
-  - semester: Summer 2025
+  - year: 2025
     list:
       - month: July
         list:
@@ -37,8 +43,6 @@ lab_photos:
             photo_url: /img/lab_photos/RSS1.jpg
           - event: "RSS 2025 🤖 & Volunteers at USC"
             photo_url: /img/lab_photos/RSS2.jpg
-  - semester: Spring 2025
-    list:
       - month: May
         list:
           - event: "Lab social: 7 wonders"
@@ -51,7 +55,7 @@ lab_photos:
         list:
           - event: Post-RSS deadline lunch with lead authors
             photo_url: /img/lab_photos/Post_RSS2025.jpg
-  - semester: Fall 2024
+  - year: 2024
     list:
       - month: September
         list:
@@ -63,10 +67,6 @@ lab_photos:
             photo_url: /img/lab_photos/Unitree_G1.jpg
           - event: Unitree Go2 demo
             photo_url: /img/lab_photos/Unitree_Go2.jpg
-  - semester: Summer 2024
-    list:
-      - month: August
-        list:
           - event: "Lab social: Detroit Pizza Depot"
             photo_url: /img/lab_photos/Lab_social.jpg
           - event: Happy birthday to Daniel!🎂
@@ -89,16 +89,16 @@ lab_photos:
 
 <div class="row">
   {% for big_group in page.lab_photos %}
-    <h1> {{big_group.semester}} </h1>
+    <h2 class="year-header" id="{{ big_group.year }}">{{ big_group.year }}</h2>
     {% for group in big_group.list %}
       {% if group.list.size > 0 %}
         {% if group.month %}
-          <h2 style="text-align: left; margin-bottom: 20px;"> {{ group.month }} </h2>
+          <h3 style="text-align: left; margin-bottom: 20px;">{{ group.month }}</h3>
         {% endif %}
         <div class="row lab_photos-row">  
           {% for lab_photos in group.list %}  
             <div class="col-xl-6 col-lg-6 col-md-6 text-center col-sm-12 col-xs-12 lab_photos-col">  
-              <img class="lab-photo img-responsive" src="{{ lab_photos.photo_url }}" alt="{{ lab_photos.event }}">    
+              <img class="lab-photo img-responsive" src="{{ lab_photos.photo_url }}" alt="{{ lab_photos.event }}"{% if lab_photos.crop_position %} style="object-position: {{ lab_photos.crop_position }};"{% endif %}>    
               <div class="photo-caption">{{ lab_photos.event }}</div>  
             </div>  
           {% endfor %}  
