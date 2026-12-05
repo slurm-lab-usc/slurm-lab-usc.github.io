@@ -122,7 +122,7 @@
   links:
     '[arXiv]': https://arxiv.org/abs/2609.25363
   short_id: 2027_HOTICE
-  site: https://hotice2027.github.io/ 
+  site: https://hotice2027.github.io/
   title: "HOTICE: Whole-Body Humanoid Object Transportation in Cluttered Environments"
   venue: In submission, 2027.
   video_embed: null
@@ -180,9 +180,9 @@
     \ Year={2027}\n}"
   img: ../img/papers/placeholder_new.png
   links:
-    '[arXiv]': 
+    '[arXiv]':
   short_id: 2027_RoboSSF
-  site: 
+  site:
   title: "RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation"
   venue: Association for the Advancement of Artificial Intelligence (AAAI), 2027.
   video_embed: null
@@ -208,7 +208,7 @@
   tags:
     - cross_embodiment
 
-- authors: "Bo-Ruei Huang, Daniel Seita, Erdem Bıyık" 
+- authors: "Bo-Ruei Huang, Daniel Seita, Erdem Bıyık"
   award: null
   bib: "@inproceedings{huang2026wacl,\n
     \ title={{Beyond the End-Effector: Learning Whole-Arm Contact Manipulation from Human Demonstrations}},\n
@@ -226,7 +226,7 @@
   tags:
     - whole_arm
 
-- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita" 
+- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita"
   award: <award>Best Paper at <a href="https://worlds-iros2026.github.io/">WORLDS</a> Workshop at IROS 2026</award>
   bib: "@inproceedings{chen2026craft,\n
     \ title={{CRAFT: Video Diffusion for Bimanual Robot Data Generation}},\n
@@ -242,10 +242,10 @@
   venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.
   video_embed: null
   tags:
-    - bimanual 
-    - data_augmentation 
+    - bimanual
+    - data_augmentation
 
-- authors: "Hao Jiang, Yue Wu, Yue Wang, Gaurav S. Sukhatme, Daniel Seita" 
+- authors: "Hao Jiang, Yue Wu, Yue Wang, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@inproceedings{jiang2026dexmulti,\n
     \ title={{Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks}},\n
@@ -254,34 +254,34 @@
     \ Year={2026}\n}"
   img: ../img/papers/DexMulti_IROS2026.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2603.11655 
+    '[arXiv]': https://arxiv.org/abs/2603.11655
   short_id: 2026_DexMulti
-  site: https://dexmulti.github.io/ 
+  site: https://dexmulti.github.io/
   title: "Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks"
   venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.
   video_embed: null
   tags:
     - dexterous_hands
-    - imitation 
+    - imitation
 
-- authors: "Ethan Foong*, Yunshuang Li*, Hao Jiang, Gaurav S. Sukhatme, Daniel Seita" 
+- authors: "Ethan Foong*, Yunshuang Li*, Hao Jiang, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@inproceedings{foong2026handful,\n
     \ title={{HANDFUL: Sequential Grasp-Conditioned Dexterous Manipulation with Resource Awareness}},\n
     \ author={Ethan Foong and Yunshuang Li and Hao Jiang and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/HANDFUL_IROS2026.gif 
+  img: ../img/papers/HANDFUL_IROS2026.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2604.25126 
+    '[arXiv]': https://arxiv.org/abs/2604.25126
   short_id: 2026_HANDFUL
-  site: https://handful-dex.github.io/ 
+  site: https://handful-dex.github.io/
   title: "HANDFUL: Sequential Grasp-Conditioned Dexterous Manipulation with Resource Awareness"
   venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.
   video_embed: null
   tags:
     - dexterous_hands
-    - reinforcement_learning 
+    - reinforcement_learning
 
 - authors: "Toan Nguyen, Weiduo Yuan, Songlin Wei, Hui Li, Daniel Seita\u2020, Yue Wang\u2020"
   award: null
@@ -290,7 +290,7 @@
     \ author={Toan Nguyen and Weiduo Yuan and Songlin Wei and Hui Li and Daniel Seita and Yue Wang},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/ICLR_IROS2026.gif 
+  img: ../img/papers/ICLR_IROS2026.gif
   links:
     '[arXiv]': https://arxiv.org/abs/2603.07530
   short_id: 2026_ICLR_ICIL
@@ -300,7 +300,7 @@
   video_embed: null
   tags:
     - imitation_learning
-    - in_context_learning 
+    - in_context_learning
 
 - authors: "Siddharth Srikanth, Freddie Liang, Ya-Chuan Hsu, Varun Bhatt, Shihan Zhao, Henry Chen, Bryon Tjanaka, Minjune Hwang, Akanksha Saran, Daniel Seita\u2020, Aaquib Tabrez\u2020, Stefanos Nikolaidis\u2020"
   award: null
@@ -309,7 +309,7 @@
     \ author={Siddharth Srikanth and Freddie Liang and Ya{-}Chuan Hsu and Varun Bhatt and Shihan Zhao and Henry Chen and Bryon Tjanaka and Minjune Hwang and Akanksha Saran and Daniel Seita and Aaquib Tabrez and Stefanos Nikolaidis},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/QDIG_IROS2026.gif 
+  img: ../img/papers/QDIG_IROS2026.gif
   links:
     '[arXiv]': https://arxiv.org/abs/2603.12510
   short_id: 2026_QDIG
@@ -318,9 +318,9 @@
   venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.
   video_embed: null
   tags:
-    - quality_diversity 
-    - red_teaming 
-    - vla 
+    - quality_diversity
+    - red_teaming
+    - vla
 
 - authors: "Zeyu Shangguan, Rajas Chitale, Rutvik Patel, Satyandra K. Gupta, Daniel Seita"
   award: <award>Best Paper at <a href="https://aistairc.github.io/IROS2026-workshop/">IARL</a> Workshop at IROS 2026</award>
@@ -338,9 +338,9 @@
   venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026.
   video_embed: null
   tags:
-    - failure_detection 
+    - failure_detection
 
-- authors: "Ayano Hiranaka*, Ya-Chuan Hsu*, Stefanos Nikolaidis, Erdem Bıyık\u2020, Daniel Seita\u2020" 
+- authors: "Ayano Hiranaka*, Ya-Chuan Hsu*, Stefanos Nikolaidis, Erdem Bıyık\u2020, Daniel Seita\u2020"
   award: null
   bib: "@inproceedings{hiranaka2026sensei,\n
     \ title={{Fix the Mind, Not the Move: Interpretable AI Assistance via Knowledge-Gap Localization}},\n
@@ -356,10 +356,10 @@
   venue: International Conference on Machine Learning (ICML), 2026.
   video_embed: null
   tags:
-    - teacher_student 
-    - intelligent_tutoring 
+    - teacher_student
+    - intelligent_tutoring
 
-- authors: "Yipeng Gao, Yunhao Ge, Peilin Cai, Daniel Seita, Laurent Itti" 
+- authors: "Yipeng Gao, Yunhao Ge, Peilin Cai, Daniel Seita, Laurent Itti"
   award: null
   bib: "@inproceedings{gao2026LAM,\n
     \ title={{LAM: Language Articulated Object Modelers}},\n
@@ -368,7 +368,7 @@
     \ Year={2026}\n}"
   img: ../img/papers/LAM_CVPR2026.gif
   links:
-    '[arXiv]': 
+    '[arXiv]':
   short_id: 2026_LAM
   site: https://gaoypeng.github.io/LAM/
   title: "LAM: Language Articulated Object Modelers"
@@ -378,7 +378,7 @@
     - articulated_objects
     - llm
 
-- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita" 
+- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@inproceedings{chen2026ropa,\n
     \ title={{ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation}},\n
@@ -387,17 +387,17 @@
     \ Year={2026}\n}"
   img: ../img/papers/ROPA_ICRA2026.gif
   links:
-    '[arXiv]': https://www.arxiv.org/abs/2509.19454 
+    '[arXiv]': https://www.arxiv.org/abs/2509.19454
   short_id: 2026_ROPA
-  site: https://ropaaug.github.io/ 
+  site: https://ropaaug.github.io/
   title: "ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation"
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
-    - bimanual 
-    - data_augmentation 
+    - bimanual
+    - data_augmentation
 
-- authors: "Yunshuang Li, Yiyang Ling, Gaurav S. Sukhatme, Daniel Seita" 
+- authors: "Yunshuang Li, Yiyang Ling, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@inproceedings{li2026nonprehensile,\n
     \ title={{Learning Geometry-Aware Nonprehensile Pushing and Pulling with Dexterous Hands}},\n
@@ -406,43 +406,43 @@
     \ Year={2026}\n}"
   img: ../img/papers/GD2P_ICRA2026.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2509.18455 
+    '[arXiv]': https://arxiv.org/abs/2509.18455
   short_id: 2026_GD2P
-  site: https://geodex2p.github.io/ 
+  site: https://geodex2p.github.io/
   title: "Learning Geometry-Aware Nonprehensile Pushing and Pulling with Dexterous Hands"
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
     - dexterous
-    - nonprehensile 
+    - nonprehensile
 
-- authors: "Yiyang Ling*, Karan Owalekar*, Oluwatobiloba Adesanya, Erdem Bıyık, Daniel Seita" 
+- authors: "Yiyang Ling*, Karan Owalekar*, Oluwatobiloba Adesanya, Erdem Bıyık, Daniel Seita"
   award: null
   bib: "@inproceedings{ling2026impact,\n
     \ title={{IMPACT: Intelligent Motion Planning with Acceptable Contact Trajectories via Vision-Language Models}},\n
     \ author={Yiyang Ling and Karan Owalekar and Oluwatobiloba Adesanya and Erdem Bıyık and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/IMPACT_ICRA2026.gif 
+  img: ../img/papers/IMPACT_ICRA2026.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2503.10110 
+    '[arXiv]': https://arxiv.org/abs/2503.10110
   short_id: 2026_IMPACT
   site: https://impact-planning.github.io/
   title: "IMPACT: Intelligent Motion Planning with Acceptable Contact Trajectories via Vision-Language Models"
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
-    - vlm 
-    - clutter 
+    - vlm
+    - clutter
 
-- authors: "Faiz Aladin, Ashwin Balasubramanian, Lars Lindemann, Daniel Seita" 
+- authors: "Faiz Aladin, Ashwin Balasubramanian, Lars Lindemann, Daniel Seita"
   award: null
   bib: "@inproceedings{aladin2026vmorals,\n
     \ title={{V-MORALS: Visual Morse Graph-Aided Discovery of Regions of Attraction in a Learned Space}},\n
     \ author={Faiz Aladin and Ashwin Balasubramanian and Lars Lindemann and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/VMORALS_ICRA2026.gif 
+  img: ../img/papers/VMORALS_ICRA2026.gif
   links:
     '[arXiv]': https://arxiv.org/abs/2602.23524
   short_id: 2026_VMORALS
@@ -452,9 +452,9 @@
   video_embed: null
   tags:
     - reachability
-    - safety 
+    - safety
 
-- authors: "Kuanning Wang, Yongchong Gu, Yuqian Fu, Zeyu Shangguan, Sicheng He, Xiangyang Xue, Yanwei Fu, Daniel Seita" 
+- authors: "Kuanning Wang, Yongchong Gu, Yuqian Fu, Zeyu Shangguan, Sicheng He, Xiangyang Xue, Yanwei Fu, Daniel Seita"
   award: null
   bib: "@inproceedings{wang2026scooping,\n
     \ title={{SCOOP'D: State-based Sim2Real Generative Policy for Generalizable Mixed-Liquid-Solid Scooping}},\n
@@ -465,16 +465,16 @@
   links:
     '[arXiv]': https://arxiv.org/abs/2510.11566
   short_id: 2026_SCOOPD
-  site: https://scoopdiff.github.io/ 
+  site: https://scoopdiff.github.io/
   title: "SCOOP'D: State-based Sim2Real Generative Policy for Generalizable Mixed-Liquid-Solid Scooping"
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
-    - scooping 
-    - deformable 
-    - sim2real 
+    - scooping
+    - deformable
+    - sim2real
 
-- authors: "Kuanning Wang*, Ke Fan*, Yuqian Fu, Siyu Lin, Hu Luo, Daniel Seita, Yanwei Fu, Yu-Gang Jiang, Xiangyang Xue" 
+- authors: "Kuanning Wang*, Ke Fan*, Yuqian Fu, Siyu Lin, Hu Luo, Daniel Seita, Yanwei Fu, Yu-Gang Jiang, Xiangyang Xue"
   award: null
   bib: "@inproceedings{wang2026orca,\n
     \ title={{OCRA: Object-Centric Learning with 3D and Tactile Priors for Human-to-Robot Action Transfer}},\n
@@ -490,17 +490,17 @@
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
-    - learn_videos 
-    - tactile 
+    - learn_videos
+    - tactile
 
-- authors: "Nikita Sarawgi, Omey M. Manyar, Fan Wang, Thinh H. Nguyen, Daniel Seita, Satyandra K. Gupta" 
+- authors: "Nikita Sarawgi, Omey M. Manyar, Fan Wang, Thinh H. Nguyen, Daniel Seita, Satyandra K. Gupta"
   award: null
   bib: "@inproceedings{sarawgi2026binpacking,\n
     \ title={{Preference-Conditioned Reinforcement Learning for Space-Time Efficient Online 3D Bin Packing}},\n
     \ author={Nikita Sarawgi and Omey M. Manyar and Fan Wang and Thinh H. Nguyen and Daniel Seita and Satyandra K. Gupta},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/BinPacking_ICRA2026.gif 
+  img: ../img/papers/BinPacking_ICRA2026.gif
   links:
     '[arXiv]': https://arxiv.org/abs/2603.07800
   short_id: 2026_binpacking
@@ -509,7 +509,7 @@
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2026.
   video_embed: null
   tags:
-    - bin_picking 
+    - bin_picking
 
 - authors: "Minjune Hwang, Yigit Korkmaz, Daniel Seita\u2020, Erdem Bıyık\u2020"
   award: null
@@ -524,13 +524,13 @@
   short_id: 2026_ReCouPLe
   site: https://github.com/mj-hwang/ReCouPLe
   title: "Causally Robust Reward Learning From Reason-Augmented Preference Feedback"
-  venue: International Conference on Learning Representations (ICLR), 2026. 
+  venue: International Conference on Learning Representations (ICLR), 2026.
   video_embed: null
   tags:
-    - rlhf 
-    - reward_learning 
+    - rlhf
+    - reward_learning
 
-- authors: "Haozhe Lou*, Mingtong Zhang*, Haoran Geng, Hanyang Zhou, Sicheng He, Zhiyuan Gao, Siheng Zhao, Jiageng Mao, Pieter Abbeel, Jitendra Malik, Daniel Seita, Yue Wang" 
+- authors: "Haozhe Lou*, Mingtong Zhang*, Haoran Geng, Hanyang Zhou, Sicheng He, Zhiyuan Gao, Siheng Zhao, Jiageng Mao, Pieter Abbeel, Jitendra Malik, Daniel Seita, Yue Wang"
   award: null
   bib: "@inproceedings{lou2026DREX,\n
     \ title={{D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping}},\n
@@ -543,11 +543,11 @@
   short_id: 2026_DREX
   site: https://louhz.github.io/drex.github.io/
   title: "D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping"
-  venue: International Conference on Learning Representations (ICLR), 2026. 
+  venue: International Conference on Learning Representations (ICLR), 2026.
   video_embed: null
   tags:
-    - real2sim2real 
-    - grasping 
+    - real2sim2real
+    - grasping
 
 - authors: "Enyu Zhao*, Vedant Raval*, Hejia Zhang*, Jiageng Mao, Zeyu Shangguan, Stefanos Nikolaidis, Yue Wang, Daniel Seita"
   award: null
@@ -560,13 +560,13 @@
   links:
     '[arXiv]': https://arxiv.org/abs/2505.09698
   short_id: 2025_ManipBench
-  site: https://manipbench.github.io/ 
+  site: https://manipbench.github.io/
   title: "ManipBench: Benchmarking Vision-Language Models for Low-Level Robot Manipulation"
-  venue: Conference on Robot Learning (CoRL), 2025. 
+  venue: Conference on Robot Learning (CoRL), 2025.
   video_embed: null
   tags:
-    - benchmark 
-    - vlm 
+    - benchmark
+    - vlm
 
 - authors: "I-Chun Arthur Liu, Jason Chen, Gaurav S. Sukhatme, Daniel Seita"
   award: null
@@ -577,11 +577,11 @@
     \ Year={2025}\n}"
   img: ../img/papers/DCODA_CoRL2025.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2505.04860 
+    '[arXiv]': https://arxiv.org/abs/2505.04860
   short_id: 2025_DCODA
-  site: https://dcodaaug.github.io/D-CODA/ 
+  site: https://dcodaaug.github.io/D-CODA/
   title: "D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation"
-  venue: Conference on Robot Learning (CoRL), 2025. 
+  venue: Conference on Robot Learning (CoRL), 2025.
   video_embed: null
   tags:
     - dexterous_hands
@@ -597,9 +597,9 @@
   links:
     '[arXiv]': https://arxiv.org/abs/2505.12934
   short_id: 2025_DiffusiveGRAIN
-  site: https://sites.google.com/view/diffusivegrain/home 
+  site: https://sites.google.com/view/diffusivegrain/home
   title: "Granular Loco-Manipulation: Repositioning Rocks Through Strategic Sand Avalanche"
-  venue: Conference on Robot Learning (CoRL), 2025. 
+  venue: Conference on Robot Learning (CoRL), 2025.
   video_embed: null
   tags:
     - dexterous_hands
@@ -615,9 +615,9 @@
   links:
     '[arXiv]': https://arxiv.org/abs/2509.22970
   short_id: 2025_RoLA
-  site: https://sihengz02.github.io/RoLA/ 
+  site: https://sihengz02.github.io/RoLA/
   title: "Robot Learning from Any Images"
-  venue: Conference on Robot Learning (CoRL), 2025. 
+  venue: Conference on Robot Learning (CoRL), 2025.
   video_embed: null
   tags:
     - Real2Sim2Real
@@ -687,10 +687,10 @@
     \ Year = {2025}\n}"
   img: ../img/papers/PhysBench_ICLR2025.gif
   links:
-    '[arXiv]': https://arxiv.org/abs/2501.16411 
+    '[arXiv]': https://arxiv.org/abs/2501.16411
     '[OpenReview]': https://openreview.net/forum?id=Q6a9W6kzv5
   short_id: 2025_PhysBench
-  site: https://physbench.github.io/ 
+  site: https://physbench.github.io/
   title: "PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding"
   venue: International Conference on Learning Representations (ICLR), 2025
   video_embed: null
