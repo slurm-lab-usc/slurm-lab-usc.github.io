@@ -34,7 +34,7 @@ You can also find publications on <a href="https://scholar.google.com/citations?
      Years up to and including `cutoff_year` are combined into one final
      "<cutoff_year> and Earlier" section. -->
 {% assign cutoff_year = 2023 %}
-{% assign pubs_by_year = site.data.pubs | group_by_exp: "pub", "pub.venue | strip | split: ' ' | last | remove: '.'" %}
+{% assign pubs_by_year = site.data.pubs | group_by_exp: "pub", "pub.venue | strip | split: ' ' | last | remove: '.' | remove: '(' | remove: ')'" %}
 {% for year_group in pubs_by_year %}
 {% assign year_num = year_group.name | plus: 0 %}
 {% if year_num > cutoff_year %}
