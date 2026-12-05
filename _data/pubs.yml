@@ -53,11 +53,11 @@
     - red_teaming
     - quality_diversity
 
-- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav Sukhatme, Daniel Seita"
+- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@article{chen2026stereoengine,\n
     \ title={{StereoEngine: Scaling Stereo Bimanual Robot Data without Stereo Cameras}},\n
-    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav Sukhatme and Daniel Seita},\n
+    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ journal={arXiv preprint arXiv:2610.12734},\n
     \ Year={2026}\n}"
   img: ../img/papers/placeholder_new.png
@@ -175,7 +175,7 @@
   award: null
   bib: "@inproceedings{wang2027robossf,\n
     \ title={{RoboSSF: Structured Semantic Foresight for Robust Robotic Manipulation}},\n
-    \ author={Kuanning_Wang and Ke Fan and Chenhao Qiu and Zeyu Shangguan and Yuqian Fu and Songen Gu and Yanwei Fu and Daniel Seita and Xiangyang Xue},\n
+    \ author={Kuanning Wang and Ke Fan and Chenhao Qiu and Zeyu Shangguan and Yuqian Fu and Songen Gu and Yanwei Fu and Daniel Seita and Xiangyang Xue},\n
     \ booktitle={Association for the Advancement of Artificial Intelligence (AAAI)},\n
     \ Year={2027}\n}"
   img: ../img/papers/placeholder_new.png
@@ -226,11 +226,11 @@
   tags:
     - whole_arm
 
-- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav Sukhatme, Daniel Seita" 
-  award: null
+- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita" 
+  award: <award>Best Paper at <a href="https://worlds-iros2026.github.io/">WORLDS</a> Workshop at IROS 2026</award>
   bib: "@inproceedings{chen2026craft,\n
     \ title={{CRAFT: Video Diffusion for Bimanual Robot Data Generation}},\n
-    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav Sukhatme and Daniel Seita},\n
+    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
   img: ../img/papers/CRAFT_IROS2026.gif
@@ -245,7 +245,7 @@
     - bimanual 
     - data_augmentation 
 
-- authors: "Hao Jiang, Yue Wu, Yue Wang, Gaurav Sukhatme, Daniel Seita" 
+- authors: "Hao Jiang, Yue Wu, Yue Wang, Gaurav S. Sukhatme, Daniel Seita" 
   award: null
   bib: "@inproceedings{jiang2026dexmulti,\n
     \ title={{Concurrent Prehensile and Nonprehensile Manipulation: A Practical Approach to Multi-Stage Dexterous Tasks}},\n
@@ -264,7 +264,7 @@
     - dexterous_hands
     - imitation 
 
-- authors: "Ethan Foong*, Yunshuang Li*, Hao Jiang, Gaurav Sukhatme, Daniel Seita" 
+- authors: "Ethan Foong*, Yunshuang Li*, Hao Jiang, Gaurav S. Sukhatme, Daniel Seita" 
   award: null
   bib: "@inproceedings{foong2026handful,\n
     \ title={{HANDFUL: Sequential Grasp-Conditioned Dexterous Manipulation with Resource Awareness}},\n
@@ -323,7 +323,7 @@
     - vla 
 
 - authors: "Zeyu Shangguan, Rajas Chitale, Rutvik Patel, Satyandra K. Gupta, Daniel Seita"
-  award: null
+  award: <award>Best Paper at <a href="https://aistairc.github.io/IROS2026-workshop/">IARL</a> Workshop at IROS 2026</award>
   bib: "@inproceedings{shangguan2026prefail,\n
     \ title={{PREFAIL: Identifying Precursors to Failures in Robotic Lift-and-Place Tasks to Improve Task Execution Performance}},\n
     \ author={Zeyu Shangguan and Rajas Chitale and Rutvik Patel and Satyandra K. Gupta and Daniel Seita},\n
@@ -378,11 +378,11 @@
     - articulated_objects
     - llm
 
-- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav Sukhatme, Daniel Seita" 
+- authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita" 
   award: null
   bib: "@inproceedings{chen2026ropa,\n
     \ title={{ROPA: Synthetic Robot Pose Generation for RGB-D Bimanual Data Augmentation}},\n
-    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav Sukhatme and Daniel Seita},\n
+    \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
   img: ../img/papers/ROPA_ICRA2026.gif
@@ -397,11 +397,11 @@
     - bimanual 
     - data_augmentation 
 
-- authors: "Yunshuang Li, Yiyang Ling, Gaurav Sukhatme, Daniel Seita" 
+- authors: "Yunshuang Li, Yiyang Ling, Gaurav S. Sukhatme, Daniel Seita" 
   award: null
   bib: "@inproceedings{li2026nonprehensile,\n
     \ title={{Learning Geometry-Aware Nonprehensile Pushing and Pulling with Dexterous Hands}},\n
-    \ author={Yunshuang Li and Yiyang Ling and Gaurav Sukhatme and Daniel Seita},\n
+    \ author={Yunshuang Li and Yiyang Ling and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
   img: ../img/papers/GD2P_ICRA2026.gif
@@ -568,11 +568,11 @@
     - benchmark 
     - vlm 
 
-- authors: "I-Chun Arthur Liu, Jason Chen, Gaurav Sukhatme, Daniel Seita"
+- authors: "I-Chun Arthur Liu, Jason Chen, Gaurav S. Sukhatme, Daniel Seita"
   award: null
   bib: "@inproceedings{liu2025DCODA,\n
     \ title={{D-CODA: Diffusion for Coordinated Dual-Arm Data Augmentation}},\n
-    \ author={I-Chun Arthur Liu and Jason Chen and Gaurav Sukhatme and Daniel Seita},\n
+    \ author={I-Chun Arthur Liu and Jason Chen and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2025}\n}"
   img: ../img/papers/DCODA_CoRL2025.gif
@@ -772,11 +772,11 @@
   tags:
     - quadruped
 
-- authors: "I-Chun Arthur Liu, Sicheng He, Daniel Seita\u2020, Gaurav Sukhatme\u2020"
+- authors: "I-Chun Arthur Liu, Sicheng He, Daniel Seita\u2020, Gaurav S. Sukhatme\u2020"
   award: null
   bib: "@inproceedings{liu2024voxactb,\n
     \ title = {{VoxAct-B: Voxel-Based Acting and Stabilizing Policy for Bimanual Manipulation}},\n
-    \ author = {I-Chun Arthur Liu and Sicheng He and Daniel Seita and Gaurav Sukhatme},\n
+    \ author = {I-Chun Arthur Liu and Sicheng He and Daniel Seita and Gaurav S. Sukhatme},\n
     \ booktitle = {Conference on Robot Learning (CoRL)},\n
     \ Year = {2024}\n}"
   img: ../img/papers/voxact-b-CORL2024.gif
@@ -814,7 +814,7 @@
   award: null
   bib: "@inproceedings{autobag2023,\n
     \ title={{AutoBag: Learning to Open Plastic Bags and Insert Objects}},\n
-    \ author={Lawrence Yunliang Chen and Baiyu Shi and Daniel Seita and Richard Cheng and Thomas Kollar and David Held and Ken Goldberg and Ken Goldberg and Ken Goldberg and Ken Goldberg and Ken Goldberg and Ken Goldberg},\n
+    \ author={Lawrence Yunliang Chen and Baiyu Shi and Daniel Seita and Richard Cheng and Thomas Kollar and David Held and Ken Goldberg},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ year={2023}\n}"
   img: ../img/papers/autobag-ICRA2023.gif
@@ -855,7 +855,7 @@
 
 - authors: Sashank Tirumala*, Thomas Weng*, Daniel Seita*, Oliver Kroemer, Zeynep
     Temel, David Held
-  award: <award>Best Paper at <a href="https://romado-workshop.github.io/ROMADO2022/">ROMADO-SI</a></award>
+  award: <award>Best Paper at <a href="https://romado-workshop.github.io/ROMADO2022/">ROMADO-SI</a> Workshop at IROS 2022</award>
   bib: "@inproceedings{tirumala2022reskin,\n
     \ title={{Learning to Singulate Layers of Cloth using Tactile Feedback}},\n
     \ author={Tirumala, Sashank and Weng, Thomas and Seita, Daniel and Kroemer, Oliver and Temel, Zeynep and Held, David},\n
@@ -869,17 +869,17 @@
   short_id: 2022reskinfabric
   site: https://sites.google.com/view/reskin-cloth/home
   title: Learning to Singulate Layers of Cloth Using Tactile Feedback
-  venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2022
+  venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2022.
   video_embed: <iframe width="560" height="315" src="https://www.youtube.com/embed/FTGbx1XDjJ0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
   tags:
     - deformable
     - multimodal
 
-- authors: "Lawrence Yunliang Chen*, Huang Huang*, Ellen Novoseller, Daniel Seita, Jeffrey Ichnowski, Michael Laskey, Richard Cheng, Thomas Kollar, Ken Goldberg"
+- authors: "Lawrence Yunliang Chen*, Huang Huang*, Ellen Novoseller, Daniel Seita, Jeff Ichnowski, Michael Laskey, Richard Cheng, Thomas Kollar, Ken Goldberg"
   award: null
   bib: "@inproceedings{flinging_2022,\n
     \ title={{Efficiently Learning Single-Arm Fling Motions to Smooth Garments}},\n
-    \ author={Lawrence Yunliang Chen and Huang Huang and Ellen Novoseller and Daniel Seita and Jeffrey Ichnowski and Michael Laskey and Richard Cheng and Thomas Kollar and Ken Goldberg},\n
+    \ author={Lawrence Yunliang Chen and Huang Huang and Ellen Novoseller and Daniel Seita and Jeff Ichnowski and Michael Laskey and Richard Cheng and Thomas Kollar and Ken Goldberg},\n
     \ booktitle={International Symposium on Robotics Research (ISRR)},\n
     \ Year={2022}\n}"
   img: ../img/papers/Single-arm-fling.gif
@@ -893,11 +893,11 @@
   tags:
     - deformable
 
-- authors: Minho Hwang, Jeffrey Ichnowski, Brijen Thananjeyan, Daniel Seita, Samuel Paradis, Danyal Fer, Thomas Low, Ken Goldberg
+- authors: Minho Hwang, Jeff Ichnowski, Brijen Thananjeyan, Daniel Seita, Samuel Paradis, Danyal Fer, Thomas Low, Ken Goldberg
   award: null
   bib: "@inproceedings{minho_superhuman_2022,\n
     \ title = {{Automating Surgical Peg Transfer: Calibration with Deep Learning Can Exceed Speed, Accuracy, and Consistency of Humans}},\n
-    \ author = {Minho Hwang and Jeffrey Ichnowski and Brijen Thananjeyan and Daniel Seita and Samuel Paradis and Danyal Fer and Thomas Low and Ken Goldberg},\n
+    \ author = {Minho Hwang and Jeff Ichnowski and Brijen Thananjeyan and Daniel Seita and Samuel Paradis and Danyal Fer and Thomas Low and Ken Goldberg},\n
     \ booktitle = {IEEE Transactions on Automation Science and Engineering (TASE)},\n
     \ Year = {2022}\n}"
   img: ../img/papers/TASE-surgery-cropped.gif
@@ -912,11 +912,11 @@
   tags:
     - deformable
 
-- authors: Vincent Lim*, Huang Huang*, Yunliang Chen, Jonathan Wang, Jeffrey Ichnowski, Daniel Seita, Michael Laskey, Ken Goldberg
+- authors: Vincent Lim*, Huang Huang*, Lawrence Yunliang Chen, Jonathan Wang, Jeff Ichnowski, Daniel Seita, Michael Laskey, Ken Goldberg
   award: null
   bib: "@inproceedings{lim2022planar,\n
     \ title = {{Planar Robot Casting with Real2Sim2Real Self-Supervised Learning}},\n
-    \ author = {Vincent Lim and Huang Huang and Lawrence Yunliang Chen and Jonathan Wang and Jeffrey Ichnowski and Daniel Seita and Michael Laskey and Ken Goldberg},\n
+    \ author = {Vincent Lim and Huang Huang and Lawrence Yunliang Chen and Jonathan Wang and Jeff Ichnowski and Daniel Seita and Michael Laskey and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ year = {2022}\n}"
   img: ../img/papers/PRC-cropped.gif
@@ -936,7 +936,7 @@
   bib: "@article{fabric_vsf_2021,\n
     \ title = {{VisuoSpatial Foresight for Physical Sequential Fabric Manipulation}},\n
     \ author = {Ryan Hoque and Daniel Seita and Ashwin Balakrishna and Aditya Ganapathi and Ajay Tanwani and Nawid Jamali and Katsu Yamane and Soshi Iba and Ken Goldberg},\n
-    \ journal = {arXiv preprint arXiv:2102.09754},\n
+    \ journal = {Autonomous Robots},\n
     \ Year = {2021}\n}"
   img: ../img/papers/VSF-AURO.gif
   links:
@@ -987,7 +987,7 @@
   tags:
     - deformable
 
-- authors: Harry Zhang, Jeffrey Ichnowski, Daniel Seita, Jonathan Wang, Huang Huang, Ken Goldberg
+- authors: Harry Zhang, Jeff Ichnowski, Daniel Seita, Jonathan Wang, Huang Huang, Ken Goldberg
   award: null
   bib: "@inproceedings{harry_rope_2021,\n
     \ title = {{Robots of the Lost Arc: Self-Supervised Learning to Dynamically Manipulate Fixed-Endpoint Cables}},\n
@@ -1023,11 +1023,11 @@
   tags: null
     - deformable
 
-- authors: Samuel Paradis, Minho Hwang, Brijen Thananjeyan, Jeffrey Ichnowski, Daniel Seita, Danyal Fer, Thomas Low, Joseph E. Gonzalez, Ken Goldberg
+- authors: Samuel Paradis, Minho Hwang, Brijen Thananjeyan, Jeff Ichnowski, Daniel Seita, Danyal Fer, Thomas Low, Joseph E. Gonzalez, Ken Goldberg
   award: null
   bib: "@inproceedings{sam_ivs_2021,\n
     \ title = {{Intermittent Visual Servoing: Efficiently Learning Policies Robust to Instrument Changes for High-precision Surgical Manipulation}},\n
-    \ author = {Samuel Paradis and Minho Hwang and Brijen Thananjeyan and Jeffrey Ichnowski and Daniel Seita and Danyal Fer and Thomas Low and Joseph E. Gonzalez and Ken Goldberg},\n
+    \ author = {Samuel Paradis and Minho Hwang and Brijen Thananjeyan and Jeff Ichnowski and Daniel Seita and Danyal Fer and Thomas Low and Joseph E. Gonzalez and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2021}\n}"
   img: ../img/papers/IVS-cropped.gif
@@ -1035,17 +1035,17 @@
     '[arXiv]': https://arxiv.org/abs/2011.06163
   short_id: 2021IVS
   site: https://sites.google.com/berkeley.edu/ivs/home
-  title: "Intermittent Visual Servoing: Efficiently Learning Policies Robust to Tool Changes for High-precision Surgical Manipulation"
+  title: "Intermittent Visual Servoing: Efficiently Learning Policies Robust to Instrument Changes for High-precision Surgical Manipulation"
   venue: IEEE International Conference on Robotics and Automation (ICRA), 2021
   video_embed: null
   tags: null
     - deformable
 
-- authors: Daniel Seita, Aditya Ganapathi, Ryan Hoque, Minho Hwang, Edward Cen, Ajay Kumar Tanwani, Ashwin Balakrishna, Brijen Thananjeyan, Jeffrey Ichnowski, Nawid Jamali, Kastu Yamane, Soshi Iba, John Canny, Ken Goldberg
+- authors: Daniel Seita, Aditya Ganapathi, Ryan Hoque, Minho Hwang, Edward Cen, Ajay Kumar Tanwani, Ashwin Balakrishna, Brijen Thananjeyan, Jeff Ichnowski, Nawid Jamali, Katsu Yamane, Soshi Iba, John Canny, Ken Goldberg
   award: null
   bib: "@inproceedings{seita_fabrics_2020,\n
     \ title = {{Deep Imitation Learning of Sequential Fabric Smoothing From an Algorithmic Supervisor}},\n
-    \ author = {Daniel Seita and Aditya Ganapathi and Ryan Hoque and Minho Hwang and Edward Cen and Ajay Kumar Tanwani and Ashwin Balakrishna and Brijen Thananjeyan and Jeffrey Ichnowski and Nawid Jamali and Katsu Yamane and Soshi Iba and John Canny and Ken Goldberg},\n
+    \ author = {Daniel Seita and Aditya Ganapathi and Ryan Hoque and Minho Hwang and Edward Cen and Ajay Kumar Tanwani and Ashwin Balakrishna and Brijen Thananjeyan and Jeff Ichnowski and Nawid Jamali and Katsu Yamane and Soshi Iba and John Canny and Ken Goldberg},\n
     \ booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year = {2020}\n}"
   img: ../img/papers/IROS-2020-cropped.gif
@@ -1059,11 +1059,11 @@
   video_embed: null
   tags: null
 
-- authors: Minho Hwang, Brijen Thananjeyan, Samuel Paradis, Daniel Seita, Jeffrey Ichnowski, Danyal Fer, Thomas Low, Ken Goldberg
+- authors: Minho Hwang, Brijen Thananjeyan, Samuel Paradis, Daniel Seita, Jeff Ichnowski, Danyal Fer, Thomas Low, Ken Goldberg
   award: null
   bib: "@inproceedings{minho_calibration_2020,\n
     \ title = {{Efficiently Calibrating Cable-Driven Surgical Robots with RGBD Fiducial Sensing and Recurrent Neural Networks}},\n
-    \ author = {Minho Hwang and Brijen Thananjeyan and Samuel Paradis and Daniel Seita and Jeffrey Ichnowski and Danyal Fer and Thomas Low and Ken Goldberg},\n
+    \ author = {Minho Hwang and Brijen Thananjeyan and Samuel Paradis and Daniel Seita and Jeff Ichnowski and Danyal Fer and Thomas Low and Ken Goldberg},\n
     \ booktitle = {IEEE Robotics and Automation Letters (RA-L)},\n
     \ Year = {2020}\n}"
   img: ../img/papers/Minho-RAL-2020.gif
@@ -1098,7 +1098,7 @@
   award: null
   bib: "@inproceedings{minho_pegs_2020,\n
     \ title = {{Applying Depth-Sensing to Automated Surgical Manipulation with a da Vinci Robot}},\n
-    \ author = {Minho Hwang and Daniel Seita and Brijen Thananjeyan and Jeffrey Ichnowski and Samuel Paradis and Danyal Fer and Thomas Low and Ken Goldberg},\n
+    \ author = {Minho Hwang and Daniel Seita and Brijen Thananjeyan and Jeff Ichnowski and Samuel Paradis and Danyal Fer and Thomas Low and Ken Goldberg},\n
     \ booktitle = {International Symposium on Medical Robotics (ISMR)},\n
     \ Year = {2020}\n}"
   img: ../img/papers/ismr_pegs.png
@@ -1150,7 +1150,7 @@
   award: null
   bib: "@inproceedings{seita_icra_2018,\n
     \ title = {{Fast and Reliable Autonomous Surgical Debridement with Cable-Driven Robots Using a Two-Phase Calibration Procedure}},\n
-    \ author = {Daniel Seita and Sanjay Krishnan and Roy Fox and Stephen McKinley and John Canny and Kenneth Goldberg},\n
+    \ author = {Daniel Seita and Sanjay Krishnan and Roy Fox and Stephen McKinley and John Canny and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2018}\n}"
   img: ../img/papers/debridement.png
