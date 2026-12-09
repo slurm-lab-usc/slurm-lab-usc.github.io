@@ -80,7 +80,10 @@ members:
           - name: Joel E. Castro Hernandez
             photo_url: /img/people/JoelCastroHernandez.png
             web_url: https://joel-ca.github.io/portfolio/
-            
+          - name: Hyeon Ah Jung
+            photo_url: /img/people/hyeonahj.jpg
+            web_url: https://www.linkedin.com/in/hyeonahj
+
   - name: Undergraduate Students
     list:
       - full: true
