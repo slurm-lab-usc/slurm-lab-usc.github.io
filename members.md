@@ -47,9 +47,6 @@ members:
           - name: Lebin Li
             photo_url: https://slurm-lab-usc.github.io/img/people/LebinLi.jpg
             web_url: https://rolibin455.github.io/
-          - name: Zinan Li
-            photo_url: https://slurm-lab-usc.github.io/img/people/Zinan.jpg
-            web_url: https://www.linkedin.com/in/zinanli02/
           - name: Autumn Kwon
             photo_url: https://slurm-lab-usc.github.io/img/people/AutumnKwon.jpg
             web_url: https://kwongaeu.github.io/
@@ -91,9 +88,6 @@ members:
           - name: Jason Chen
             photo_url: https://slurm-lab-usc.github.io/img/people/JasonChen.jpeg
             web_url: https://jasoonchen.com/
-          - name: Freddie Liang
-            photo_url: https://slurm-lab-usc.github.io/img/people/FreddieLiang.jpeg
-            web_url: https://www.linkedin.com/in/freddie-liang/
           - name: Bruce Zhang
             photo_url: https://slurm-lab-usc.github.io/img/people/BruceZhang_photo.jpeg
             web_url: https://www.linkedin.com/in/changyang-zhang-351221329/
@@ -136,6 +130,10 @@ members:
       - name: Undergraduate Students
         full: False
         list:
+          - name: Freddie Liang
+            period: 2025-2026 (CS)
+            web_url: https://www.linkedin.com/in/freddie-liang/
+            next_step: Datology (startup)
           - name: Kevin Kim
             period: 2025-2026 (CS and AMCM)
             web_url: https://minjunkevink.github.io/
@@ -176,6 +174,10 @@ members:
       - name: Master's Students
         full: False
         list:
+          - name: Zinan Li
+            period: 2025-2026 (CS)
+            web_url: https://www.linkedin.com/in/zinanli02/
+            next_step: Starpilot
           - name: Chenhao Liang
             period: 2026 (CS)
             web_url: https://www.linkedin.com/in/chenhao-liang/
