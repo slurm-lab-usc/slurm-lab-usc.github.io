@@ -14,44 +14,25 @@
 # Current tags for research areas, see the research areas page for more details:
 # deform_obj_manip, 3D_afford_obj_manip, multimodal, rl_algs, auto_driving, active_perception, self_sup_rob
 
-- authors: "Xinyi Yu, Yunshuang Li, Daniel Seita, Gaurav S. Sukhatme"
+- authors: "Jason Chen*, Toan Nguyen*, Yue Wang\u2020, Daniel Seita\u2020"
   award: null
-  bib: "@article{yu2026armful,\n
-    \ title={{ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects}},\n
-    \ author={Xinyi Yu and Yunshuang Li and Daniel Seita and Gaurav S. Sukhatme},\n
-    \ journal={arXiv preprint arXiv:2611.20692},\n
+  bib: "@article{chen2026agentmimic,\n
+    \ title={{AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing}},\n
+    \ author={Jason Chen and Toan Nguyen and Yue Wang and Daniel Seita},\n
+    \ journal={arXiv preprint arXiv:2612.12289},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/AgentMimic_2027.mp4
   links:
-    '[arXiv]': https://arxiv.org/abs/2611.20692
-  short_id: 2027_ARMFUL
-  site: https://manipulation-armful.github.io/
-  title: "ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects"
+    '[arXiv]': https://arxiv.org/abs/2612.12289
+  short_id: 2027_AgentMimic
+  site: https://agentmimic.github.io/
+  title: "AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing"
   venue: In submission, 2027.
   video_embed: null
   tags:
-    - whole_arm
-    - grasping
-
-- authors: "Shihan Zhao, Henry Chen, Ya-Chuan Hsu, Minjune Hwang, Siddharth Srikanth, Freddie Liang, Akanksha Saran, Aaquib Tabrez\u2020, Stefanos Nikolaidis\u2020, Daniel Seita\u2020"
-  award: null
-  bib: "@article{zhao2026qdeg,\n
-    \ title={{Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation}},\n
-    \ author={Shihan Zhao and Henry Chen and Ya-Chuan Hsu and Minjune Hwang and Siddharth Srikanth and Freddie Liang and Akanksha Saran and Aaquib Tabrez and Stefanos Nikolaidis and Daniel Seita},\n
-    \ journal={arXiv preprint arXiv:2610.14415},\n
-    \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
-  links:
-    '[arXiv]': https://arxiv.org/abs/2610.14415
-  short_id: 2027_QDEG
-  site: https://qd-env.github.io/qdeg/
-  title: "Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation"
-  venue: In submission, 2027.
-  video_embed: null
-  tags:
-    - vla
-    - red_teaming
-    - quality_diversity
+    - humanoid
+    - cross_embodiment
+    - llm
 
 - authors: "Jason Chen, I-Chun Arthur Liu, Gaurav S. Sukhatme, Daniel Seita"
   award: null
@@ -60,7 +41,7 @@
     \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ journal={arXiv preprint arXiv:2610.12734},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/StereoEngine_2027.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2610.12734
   short_id: 2027_StereoEngine
@@ -80,7 +61,7 @@
     \ author={I-Chun Arthur Liu and Jason Chen and Gaurav S. Sukhatme and Daniel Seita},\n
     \ journal={arXiv preprint arXiv:2610.04805},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/ExStereo_2027.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2610.04805
   short_id: 2027_ExStereo
@@ -92,25 +73,6 @@
     - vla
     - 3D
 
-- authors: "Zinan Li*, Yiyang Ling*, Yuming Gu, Binghao Huang, Chenhao Liang, Sharfin Islam, Hisham Bedri, John Chirikjian, Yunzhu Li, Stefanos Nikolaidis, Daniel Seita"
-  award: null
-  bib: "@article{li2026felt,\n
-    \ title={{FELT: Generating Tactile Signals from Vision for Visuo-Tactile Manipulation}},\n
-    \ author={Zinan Li and Yiyang Ling and Yuming Gu and Binghao Huang and Chenhao Liang and Sharfin Islam and Hisham Bedri and John Chirikjian and Yunzhu Li and Stefanos Nikolaidis and Daniel Seita},\n
-    \ journal={arXiv preprint arXiv:2607.20683},\n
-    \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
-  links:
-    '[arXiv]': https://arxiv.org/abs/2607.20683
-  short_id: 2027_FELT
-  site: https://felt-tactile.github.io/
-  title: "FELT: Generating Tactile Signals from Vision for Visuo-Tactile Manipulation"
-  venue: In submission, 2027.
-  video_embed: null
-  tags:
-    - tactile
-    - multimodal
-
 - authors: "Toan Nguyen, Weiduo Yuan*, Siheng Zhao*, Yue Wang\u2020, Daniel Seita\u2020"
   award: null
   bib: "@article{nguyen2026hotice,\n
@@ -118,7 +80,7 @@
     \ author={Toan Nguyen and Weiduo Yuan and Siheng Zhao and Yue Wang and Daniel Seita},\n
     \ journal={arXiv preprint arXiv:2609.25363},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/HOTICE_2027.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2609.25363
   short_id: 2027_HOTICE
@@ -137,7 +99,7 @@
     \ author={Hao Jiang and Luis Dominguez and Daniel Seita},\n
     \ journal={arXiv preprint arXiv:2609.24068},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/TouchMatter_2027.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2609.24068
   short_id: 2027_TouchMatter
@@ -150,6 +112,64 @@
     - tactile
     - clutter
 
+- authors: "Xinyi Yu, Yunshuang Li, Daniel Seita, Gaurav S. Sukhatme"
+  award: null
+  bib: "@article{yu2026armful,\n
+    \ title={{ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects}},\n
+    \ author={Xinyi Yu and Yunshuang Li and Daniel Seita and Gaurav S. Sukhatme},\n
+    \ journal={arXiv preprint arXiv:2611.20692},\n
+    \ Year={2026}\n}"
+  img: ../img/papers/ARMFUL_2027.mp4
+  links:
+    '[arXiv]': https://arxiv.org/abs/2611.20692
+  short_id: 2027_ARMFUL
+  site: https://manipulation-armful.github.io/
+  title: "ARMFUL: Learning Whole-Arm Grasp Configurations for Single-Arm Pickup of Large Objects"
+  venue: In submission, 2027.
+  video_embed: null
+  tags:
+    - whole_arm
+    - grasping
+
+- authors: "Shihan Zhao, Henry Chen, Ya-Chuan Hsu, Minjune Hwang, Siddharth Srikanth, Freddie Liang, Akanksha Saran, Aaquib Tabrez\u2020, Stefanos Nikolaidis\u2020, Daniel Seita\u2020"
+  award: null
+  bib: "@article{zhao2026qdeg,\n
+    \ title={{Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation}},\n
+    \ author={Shihan Zhao and Henry Chen and Ya-Chuan Hsu and Minjune Hwang and Siddharth Srikanth and Freddie Liang and Akanksha Saran and Aaquib Tabrez and Stefanos Nikolaidis and Daniel Seita},\n
+    \ journal={arXiv preprint arXiv:2610.14415},\n
+    \ Year={2026}\n}"
+  img: ../img/papers/QDEG_2027.mp4
+  links:
+    '[arXiv]': https://arxiv.org/abs/2610.14415
+  short_id: 2027_QDEG
+  site: https://qd-env.github.io/qdeg/
+  title: "Red-Teaming of Vision-Language-Action Models via Quality Diversity Environment Generation"
+  venue: In submission, 2027.
+  video_embed: null
+  tags:
+    - vla
+    - red_teaming
+    - quality_diversity
+
+- authors: "Zinan Li*, Yiyang Ling*, Yuming Gu, Binghao Huang, Chenhao Liang, Sharfin Islam, Hisham Bedri, John Chirikjian, Yunzhu Li, Stefanos Nikolaidis, Daniel Seita"
+  award: null
+  bib: "@article{li2026felt,\n
+    \ title={{FELT: Generating Tactile Signals from Vision for Visuo-Tactile Manipulation}},\n
+    \ author={Zinan Li and Yiyang Ling and Yuming Gu and Binghao Huang and Chenhao Liang and Sharfin Islam and Hisham Bedri and John Chirikjian and Yunzhu Li and Stefanos Nikolaidis and Daniel Seita},\n
+    \ journal={arXiv preprint arXiv:2607.20683},\n
+    \ Year={2026}\n}"
+  img: ../img/papers/FELT_2027.mp4
+  links:
+    '[arXiv]': https://arxiv.org/abs/2607.20683
+  short_id: 2027_FELT
+  site: https://felt-tactile.github.io/
+  title: "FELT: Generating Tactile Signals from Vision for Visuo-Tactile Manipulation"
+  venue: In submission, 2027.
+  video_embed: null
+  tags:
+    - tactile
+    - multimodal
+
 - authors: "Nhat Chung*, Toan Nguyen*, Tianrun Hu, Yun Xing, Puming Jiang, Tuan-Anh Vu, Bohao Qu, Yedi Zhang, Yue Cao, Jie Zhang, Qing Guo, Yue Wang, Ming-Ming Cheng, Jin Song Dong, Cheston Tan, Harold Soh, David Hsu, Daniel Seita, Ivor Tsang"
   award: null
   bib: "@article{chung2026vlasafety,\n
@@ -158,7 +178,7 @@
     \ journal={Preprints},\n
     \ doi={10.20944/preprints202610.2762.v1},\n
     \ Year={2026}\n}"
-  img: ../img/papers/placeholder_new.png
+  img: ../img/papers/VLA_Survey_2027.png
   links:
     '[Preprint]': https://www.preprints.org/manuscript/202610.2762
   short_id: 2027_VLASafetySurvey
@@ -178,7 +198,7 @@
     \ author={Kuanning Wang and Ke Fan and Chenhao Qiu and Zeyu Shangguan and Yuqian Fu and Songen Gu and Yanwei Fu and Daniel Seita and Xiangyang Xue},\n
     \ booktitle={Association for the Advancement of Artificial Intelligence (AAAI)},\n
     \ Year={2027}\n}"
-  img: ../img/papers/RoboSSF_AAAI2027.gif
+  img: ../img/papers/RoboSSF_AAAI2027.mp4
   links:
     '[arXiv]':
   short_id: 2027_RoboSSF
@@ -189,7 +209,6 @@
   tags:
     - cross_embodiment
 
-
 - authors: "Yufei Ding*, Yi Du*, Weiduo Yuan, Hao Jiang, Dylan Goetting, Lawrence Yunliang Chen, Daniel Seita\u2020, Yue Wang\u2020"
   award: null
   bib: "@inproceedings{ding2026unilatent,\n
@@ -197,7 +216,7 @@
     \ author={Yufei Ding and Yi Du and Weiduo Yuan and Hao Jiang and Dylan Goetting and Lawrence Yunliang Chen and Daniel Seita and Yue Wang},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/UniLatent_CoRL2026.gif
+  img: ../img/papers/UniLatent_CoRL2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2611.10061
   short_id: 2026_UniLatent
@@ -215,7 +234,7 @@
     \ author={Bo-Ruei Huang and Daniel Seita and Erdem Bıyık},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/WACL_CoRL2026.gif
+  img: ../img/papers/WACL_CoRL2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2610.17802
   short_id: 2026_WACL
@@ -233,7 +252,7 @@
     \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/CRAFT_IROS2026.gif
+  img: ../img/papers/CRAFT_IROS2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2604.03552
   short_id: 2026_CRAFT
@@ -252,7 +271,7 @@
     \ author={Hao Jiang and Yue Wu and Yue Wang and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/DexMulti_IROS2026.gif
+  img: ../img/papers/DexMulti_IROS2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.11655
   short_id: 2026_DexMulti
@@ -271,7 +290,7 @@
     \ author={Ethan Foong and Yunshuang Li and Hao Jiang and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/HANDFUL_IROS2026.gif
+  img: ../img/papers/HANDFUL_IROS2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2604.25126
   short_id: 2026_HANDFUL
@@ -290,7 +309,7 @@
     \ author={Toan Nguyen and Weiduo Yuan and Songlin Wei and Hui Li and Daniel Seita and Yue Wang},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/ICLR_IROS2026.gif
+  img: ../img/papers/ICLR_IROS2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.07530
   short_id: 2026_ICLR_ICIL
@@ -309,7 +328,7 @@
     \ author={Siddharth Srikanth and Freddie Liang and Ya{-}Chuan Hsu and Varun Bhatt and Shihan Zhao and Henry Chen and Bryon Tjanaka and Minjune Hwang and Akanksha Saran and Daniel Seita and Aaquib Tabrez and Stefanos Nikolaidis},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/QDIG_IROS2026.gif
+  img: ../img/papers/QDIG_IROS2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.12510
   short_id: 2026_QDIG
@@ -329,7 +348,7 @@
     \ author={Zeyu Shangguan and Rajas Chitale and Rutvik Patel and Satyandra K. Gupta and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/PREFAIL.gif
+  img: ../img/papers/PREFAIL.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2607.16921
   short_id: 2026_PREFAIL
@@ -347,7 +366,7 @@
     \ author={Ayano Hiranaka and Ya-Chuan Hsu and Stefanos Nikolaidis and Erdem Bıyık and Daniel Seita},\n
     \ booktitle={International Conference on Machine Learning (ICML)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/sensei-thumbnail-wide-ICML2026.gif
+  img: ../img/papers/sensei-thumbnail-wide-ICML2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2606.05602
   short_id: 2026_SENSEI
@@ -366,7 +385,7 @@
     \ author={Yipeng Gao and Yunhao Ge and Peilin Cai and Daniel Seita and Laurent Itti},\n
     \ booktitle={Computer Vision and Pattern Recognition (CVPR)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/LAM_CVPR2026.gif
+  img: ../img/papers/LAM_CVPR2026.mp4
   links:
     '[arXiv]':
   short_id: 2026_LAM
@@ -385,7 +404,7 @@
     \ author={Jason Chen and I-Chun Arthur Liu and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/ROPA_ICRA2026.gif
+  img: ../img/papers/ROPA_ICRA2026.mp4
   links:
     '[arXiv]': https://www.arxiv.org/abs/2509.19454
   short_id: 2026_ROPA
@@ -404,7 +423,7 @@
     \ author={Yunshuang Li and Yiyang Ling and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/GD2P_ICRA2026.gif
+  img: ../img/papers/GD2P_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2509.18455
   short_id: 2026_GD2P
@@ -423,7 +442,7 @@
     \ author={Yiyang Ling and Karan Owalekar and Oluwatobiloba Adesanya and Erdem Bıyık and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/IMPACT_ICRA2026.gif
+  img: ../img/papers/IMPACT_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2503.10110
   short_id: 2026_IMPACT
@@ -442,7 +461,7 @@
     \ author={Faiz Aladin and Ashwin Balasubramanian and Lars Lindemann and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/VMORALS_ICRA2026.gif
+  img: ../img/papers/VMORALS_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2602.23524
   short_id: 2026_VMORALS
@@ -461,7 +480,7 @@
     \ author={Kuanning Wang and Yongchong Gu and Yuqian Fu and Zeyu Shangguan and Sicheng He and Xiangyang Xue and Yanwei Fu and Daniel Seita},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/SCOOPD_ICRA2026.gif
+  img: ../img/papers/SCOOPD_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2510.11566
   short_id: 2026_SCOOPD
@@ -481,7 +500,7 @@
     \ author={Kuanning Wang and Ke Fan and Yuqian Fu and Siyu Lin and Hu Luo and Daniel Seita and Yanwei Fu and Yu{-}Gang Jiang and Xiangyang Xue},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/OCRA_ICRA2026.gif
+  img: ../img/papers/OCRA_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.14401
   short_id: 2026_OCRA
@@ -500,7 +519,7 @@
     \ author={Nikita Sarawgi and Omey M. Manyar and Fan Wang and Thinh H. Nguyen and Daniel Seita and Satyandra K. Gupta},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/BinPacking_ICRA2026.gif
+  img: ../img/papers/BinPacking_ICRA2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.07800
   short_id: 2026_binpacking
@@ -518,7 +537,7 @@
     \ author={Minjune Hwang and Yigit Korkmaz and Daniel Seita and Erdem Bıyık},\n
     \ booktitle={International Conference on Learning Representations (ICLR)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/ReCouPLe_ICLR2026.gif
+  img: ../img/papers/ReCouPLe_ICLR2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.04861
   short_id: 2026_ReCouPLe
@@ -537,7 +556,7 @@
     \ author={Haozhe Lou and Mingtong Zhang and Haoran Geng and Hanyang Zhou and Sicheng He and Zhiyuan Gao and Siheng Zhao and Jiageng Mao and Pieter Abbeel and Jitendra Malik and Daniel Seita and Yue Wang},\n
     \ booktitle={International Conference on Learning Representations (ICLR)},\n
     \ Year={2026}\n}"
-  img: ../img/papers/DREX_ICLR2026.gif
+  img: ../img/papers/DREX_ICLR2026.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2603.01151
   short_id: 2026_DREX
@@ -556,7 +575,7 @@
     \ author={Enyu Zhao and Vedant Raval and Hejia Zhang and Jiageng Mao and Zeyu Shangguan and Stefanos Nikolaidis and Yue Wang and Daniel Seita},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/ManipBench_CoRL2025.gif
+  img: ../img/papers/ManipBench_CoRL2025.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2505.09698
   short_id: 2025_ManipBench
@@ -575,7 +594,7 @@
     \ author={I-Chun Arthur Liu and Jason Chen and Gaurav S. Sukhatme and Daniel Seita},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/DCODA_CoRL2025.gif
+  img: ../img/papers/DCODA_CoRL2025.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2505.04860
   short_id: 2025_DCODA
@@ -593,7 +612,7 @@
     \ author={Haodi Hu and Yue Wu and Feifei Qian and Daniel Seita},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/DiffusiveGRAIN_CoRL2025.gif
+  img: ../img/papers/DiffusiveGRAIN_CoRL2025.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2505.12934
   short_id: 2025_DiffusiveGRAIN
@@ -611,7 +630,7 @@
     \ author={Siheng Zhao and Jiageng Mao and Wei Chow and Zeyu Shangguan and Tianheng Shi and Rong Xue and Yuxi Zheng and Yijia Weng and Yang You and Daniel Seita and Leonidas Guibas and Sergey Zakharov and Vitor Campagnolo Guizilini and Yue Wang},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/RoLA_CoRL2025.gif
+  img: ../img/papers/RoLA_CoRL2025.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2509.22970
   short_id: 2025_RoLA
@@ -629,7 +648,7 @@
     \ author={Sicheng He and Zeyu Shangguan and Kuanning Wang and Yongchong Gu and Yuqian Fu and Yanwei Fu and Daniel Seita},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/SeqDex-IROS.gif
+  img: ../img/papers/SeqDex-IROS.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2503.09078
   short_id: 2025_SeqDexGrasp
@@ -647,7 +666,7 @@
     \ author={Hanyang Zhou and Haozhe Lou and Wenhao Liu and Enyu Zhao and Yue Wang and Daniel Seita},\n
     \ booktitle={International Symposium on Experimental Robotics (ISER)},\n
     \ Year={2025}\n}"
-  img: ../img/papers/MOTIF_hand.gif
+  img: ../img/papers/MOTIF_hand.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2506.19201
   short_id: 2025_MOTIF_v1
@@ -685,7 +704,7 @@
     \ author = {Wei Chow and Jiageng Mao and Boyi Li and Daniel Seita and Vitor Campagnolo Guizilini and Yue Wang},\n
     \ booktitle = {International Conference on Learning Representations (ICLR)},\n
     \ Year = {2025}\n}"
-  img: ../img/papers/PhysBench_ICLR2025.gif
+  img: ../img/papers/PhysBench_ICLR2025.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2501.16411
     '[OpenReview]': https://openreview.net/forum?id=Q6a9W6kzv5
@@ -705,7 +724,7 @@
     \ author = {Zeyu Shangguan and Daniel Seita and Mohammad Rostami},\n
     \ booktitle = {IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n
     \ Year = {2025}\n}"
-  img: ../img/papers/WACV.gif
+  img: ../img/papers/WACV.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2403.16188
   short_id: 2025_CDMMFSOD
@@ -723,7 +742,7 @@
 	  \ author = {Hao Jiang and Yuhai Wang and Hanyang Zhou and Daniel Seita}, \n
     \ booktitle = {International Symposium of Robotics Research (ISRR)},\n
     \ Year = {2024}\n}"
-  img: ../img/papers/SOPE-2024-ISRR.gif
+  img: ../img/papers/SOPE-2024-ISRR.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2409.00643
   short_id: 2024_SOPE
@@ -742,7 +761,7 @@
     \ author = {Vedant Raval and Enyu Zhao and Hejia Zhang and Stefanos Nikolaidis and Daniel Seita},\n
     \ booktitle = {International Symposium of Robotics Research (ISRR)},\n
     \ Year = {2024}\n}"
-  img: ../img/papers/GPT-Fabric-Fold.gif
+  img: ../img/papers/GPT-Fabric-Fold.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2406.09640
   short_id: 2024_GPTFabric
@@ -761,7 +780,7 @@
     \ author = {Haodi Hu and Feifei Qian and Daniel Seita},\n
     \ booktitle = {Conference on Robot Learning (CoRL)},\n
     \ Year = {2024}\n}"
-  img: ../img/papers/GRAIN_CoRL.gif
+  img: ../img/papers/GRAIN_CoRL.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2407.01898
   short_id: 2024_GRAIN
@@ -779,7 +798,7 @@
     \ author = {I-Chun Arthur Liu and Sicheng He and Daniel Seita and Gaurav S. Sukhatme},\n
     \ booktitle = {Conference on Robot Learning (CoRL)},\n
     \ Year = {2024}\n}"
-  img: ../img/papers/voxact-b-CORL2024.gif
+  img: ../img/papers/voxact-b-CORL2024.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2407.04152
   short_id: 2024_VoxActB
@@ -798,7 +817,7 @@
     \ author={Lawrence Yunliang Chen and Baiyu Shi and Roy Lin and Daniel Seita and Ayah Ahmad and Richard Cheng and Thomas Kollar and David Held and Ken Goldberg},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ year={2023}\n}"
-  img: ../img/papers/SLIP-Bagging.gif
+  img: ../img/papers/SLIP-Bagging.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2303.16898
   short_id: 2023slipbagging
@@ -817,7 +836,7 @@
     \ author={Lawrence Yunliang Chen and Baiyu Shi and Daniel Seita and Richard Cheng and Thomas Kollar and David Held and Ken Goldberg},\n
     \ booktitle={International Conference on Robotics and Automation (ICRA)},\n
     \ year={2023}\n}"
-  img: ../img/papers/autobag-ICRA2023.gif
+  img: ../img/papers/autobag-ICRA2023.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2210.17217
     '[Twitter]': https://twitter.com/Lawrence_Y_Chen/status/1638955099186933761
@@ -838,7 +857,7 @@
     \ author={Seita, Daniel and Wang, Yufei and Shetty, Sarthak and Li, Edward and Erickson, Zackory and Held, David},\n
     \ booktitle={Conference on Robot Learning (CoRL)},\n
     \ year={2022}\n}"
-  img: ../img/papers/toolflownet.gif
+  img: ../img/papers/toolflownet.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2211.09006
     '[Poster]': https://docs.google.com/presentation/d/1CqSfyEfcakvNYrZblt4KmScOub06qmN6jRar8YlPHNM/edit?usp=sharing
@@ -861,7 +880,7 @@
     \ author={Tirumala, Sashank and Weng, Thomas and Seita, Daniel and Kroemer, Oliver and Temel, Zeynep and Held, David},\n
     \ booktitle={International Conference on Intelligent Robots and Systems (IROS)},\n
     \ year={2022}\n}"
-  img: ../img/papers/iros2022-singulating-layers-fabric-reskin-220x116.gif
+  img: ../img/papers/iros2022-singulating-layers-fabric-reskin-220x116.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2207.11196
     '[Twitter]': https://twitter.com/thomas_weng/status/1583154200162115584
@@ -882,7 +901,7 @@
     \ author={Lawrence Yunliang Chen and Huang Huang and Ellen Novoseller and Daniel Seita and Jeff Ichnowski and Michael Laskey and Richard Cheng and Thomas Kollar and Ken Goldberg},\n
     \ booktitle={International Symposium on Robotics Research (ISRR)},\n
     \ Year={2022}\n}"
-  img: ../img/papers/Single-arm-fling.gif
+  img: ../img/papers/Single-arm-fling.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2206.08921
   short_id: 2022singlearmfling
@@ -900,7 +919,7 @@
     \ author = {Minho Hwang and Jeff Ichnowski and Brijen Thananjeyan and Daniel Seita and Samuel Paradis and Danyal Fer and Thomas Low and Ken Goldberg},\n
     \ booktitle = {IEEE Transactions on Automation Science and Engineering (TASE)},\n
     \ Year = {2022}\n}"
-  img: ../img/papers/TASE-surgery-cropped.gif
+  img: ../img/papers/TASE-surgery-cropped.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2012.12844
     '[NYTimes]': https://www.nytimes.com/2021/04/30/technology/robot-surgery-surgeon.html
@@ -919,7 +938,7 @@
     \ author = {Vincent Lim and Huang Huang and Lawrence Yunliang Chen and Jonathan Wang and Jeff Ichnowski and Daniel Seita and Michael Laskey and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ year = {2022}\n}"
-  img: ../img/papers/PRC-cropped.gif
+  img: ../img/papers/PRC-cropped.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2111.04814
     '[Twitter]': https://twitter.com/RavenHuang4/status/1458125568273108992
@@ -938,7 +957,7 @@
     \ author = {Ryan Hoque and Daniel Seita and Ashwin Balakrishna and Aditya Ganapathi and Ajay Tanwani and Nawid Jamali and Katsu Yamane and Soshi Iba and Ken Goldberg},\n
     \ journal = {Autonomous Robots},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/VSF-AURO.gif
+  img: ../img/papers/VSF-AURO.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2102.09754
     '[Blog]': https://bair.berkeley.edu/blog/2020/05/05/fabrics/
@@ -956,7 +975,7 @@
     \ author = {Ryan Hoque and Ashwin Balakrishna and Carl Putterman and Michael Luo and Daniel S. Brown and Daniel Seita and Brijen Thananjeyan and Ellen Novoseller and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Automation Science and Engineering (CASE)},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/Lazy-DAgger-CASE.gif
+  img: ../img/papers/Lazy-DAgger-CASE.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2104.00053
   short_id: 2022_LazyDAgger
@@ -974,7 +993,7 @@
     \ author = {Daniel Seita and Pete Florence and Jonathan Tompson and Erwin Coumans and Vikas Sindhwani and Ken Goldberg and Andy Zeng},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/GCTN-cropped.gif
+  img: ../img/papers/GCTN-cropped.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2012.03385
     '[Blog]': https://ai.googleblog.com/2021/05/learning-to-manipulate-deformable.html
@@ -994,7 +1013,7 @@
     \ author = {Harry Zhang and Jeff Ichnowski and Daniel Seita and Jonathan Wang and Huang Huang and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/robots_lost_arc_ICRA.gif
+  img: ../img/papers/robots_lost_arc_ICRA.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2011.04840
   short_id: 2021_robots_lost_arc
@@ -1012,7 +1031,7 @@
     \ author = {Aditya Ganapathi and Priya Sundaresan and Brijen Thananjeyan and Ashwin Balakrishna and Daniel Seita and Jennifer Grannen and Minho Hwang and Ryan Hoque and Joseph Gonzalez and Nawid Jamali and Katsu Yamane and Soshi Iba and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/Cloth-Descriptor-ICRA.gif
+  img: ../img/papers/Cloth-Descriptor-ICRA.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2003.12698
   short_id: 2021_cloth_corresp
@@ -1030,7 +1049,7 @@
     \ author = {Samuel Paradis and Minho Hwang and Brijen Thananjeyan and Jeff Ichnowski and Daniel Seita and Danyal Fer and Thomas Low and Joseph E. Gonzalez and Ken Goldberg},\n
     \ booktitle = {IEEE International Conference on Robotics and Automation (ICRA)},\n
     \ Year = {2021}\n}"
-  img: ../img/papers/IVS-cropped.gif
+  img: ../img/papers/IVS-cropped.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2011.06163
   short_id: 2021IVS
@@ -1048,7 +1067,7 @@
     \ author = {Daniel Seita and Aditya Ganapathi and Ryan Hoque and Minho Hwang and Edward Cen and Ajay Kumar Tanwani and Ashwin Balakrishna and Brijen Thananjeyan and Jeff Ichnowski and Nawid Jamali and Katsu Yamane and Soshi Iba and John Canny and Ken Goldberg},\n
     \ booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},\n
     \ Year = {2020}\n}"
-  img: ../img/papers/IROS-2020-cropped.gif
+  img: ../img/papers/IROS-2020-cropped.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/1910.04854
     '[Blog]': https://bair.berkeley.edu/blog/2020/05/05/fabrics/
@@ -1066,7 +1085,7 @@
     \ author = {Minho Hwang and Brijen Thananjeyan and Samuel Paradis and Daniel Seita and Jeff Ichnowski and Danyal Fer and Thomas Low and Ken Goldberg},\n
     \ booktitle = {IEEE Robotics and Automation Letters (RA-L)},\n
     \ Year = {2020}\n}"
-  img: ../img/papers/Minho-RAL-2020.gif
+  img: ../img/papers/Minho-RAL-2020.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2003.08520
   short_id: 2020_Minho_RAL
@@ -1083,7 +1102,7 @@
     \ author = {Ryan Hoque and Daniel Seita and Ashwin Balakrishna and Aditya Ganapathi and Ajay Tanwani and Nawid Jamali and Katsu Yamane and Soshi Iba and Ken Goldberg},\n
     \ booktitle = {Robotics: Science and Systems (RSS)},\n
     \ Year = {2020}\n}"
-  img: ../img/papers/VSF-RSS.gif
+  img: ../img/papers/VSF-RSS.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/2003.09044
     '[Blog]': https://bair.berkeley.edu/blog/2020/05/05/fabrics/
@@ -1118,7 +1137,7 @@
     \ author = {Daniel Seita and Nawid Jamali and Michael Laskey and Ron Berenstein and Ajay Kumar Tanwani and Prakash Baskaran and Soshi Iba and John Canny and Ken Goldberg},\n
     \ booktitle = {International Symposium on Robotics Research (ISRR)},\n
     \ Year = {2019}\n}"
-  img: ../img/papers/Bed-Make-ISRR.gif
+  img: ../img/papers/Bed-Make-ISRR.mp4
   links:
     '[arXiv]': https://arxiv.org/abs/1809.09810
     '[Blog]': https://bair.berkeley.edu/blog/2018/10/23/depth-sensing/

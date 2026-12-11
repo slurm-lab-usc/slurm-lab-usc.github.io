@@ -1,7 +1,12 @@
 <tr>
     {% if pub.img %}
         <td class='pubimg' width="250" height="100" style="text-align:center">
-            <img src="{{pub.img}}" img width="250" />
+            {% assign img_ext = pub.img | split: '.' | last | downcase %}
+            {% if img_ext == 'mp4' or img_ext == 'webm' %}
+                <video src="{{pub.img}}" width="250" autoplay loop muted playsinline preload="metadata"></video>
+            {% else %}
+                <img src="{{pub.img}}" width="250" loading="lazy" />
+            {% endif %}
         </td>
     {% endif %}
     <td>

@@ -36,7 +36,7 @@
     \ author={Daniel Seita and Justin Kerr and John Canny and Ken Goldberg},\n
     \ booktitle={IROS Workshop on Deformable Object Manipulation},\n
     \ year={2021}\n}"
-  img: ../img/papers/init_results_bags_283x150.gif
+  img: ../img/papers/init_results_bags_283x150.mp4
   links:
     '[PDF]': ../assets/papers/Seita_Physical-Bag-Manipulation_Sept05_final.pdf
   short_id: 2021_bag_initial
