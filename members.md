@@ -153,7 +153,7 @@ members:
           - name: Letian Zhang
             web_url: https://www.linkedin.com/in/letian-zhang-630b37235/
             period: 2024-2025 (CS)
-            next_step: CMU, INI MSIS from 2025 --> Google
+            next_step: CMU, INI MSIS from 2025 -> Google
           - name: Oluwatobiloba Adesanya
             web_url: https://www.linkedin.com/in/oluwatobilobaadesanya
             period: 2024-2025 (CS)
